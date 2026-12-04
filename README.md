@@ -1,4 +1,4 @@
-# Stephen Müller
+# Stephen Müller, MSc. MA.
 
 *Philosophy · Logic · Artificial Intelligence*
 
