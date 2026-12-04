@@ -2,9 +2,9 @@
 
 *Philosophy · Logic · Artificial Intelligence*
 
-I am a PhD researcher in analytic philosophy of mind, with an MA in Philosophy and an MSc in Psychology. My academic and professional interests lie at the intersection of conceptual analysis, formal reasoning, cognition, and artificial intelligence.
+I work in LLM evaluation, benchmark development, and quality assurance, with a particular interest in formal and conceptual reasoning.
 
-Alongside my academic work, I work on LLM evaluation, benchmark development, and quality assurance.
+My academic background spans philosophy and psychology (MA and MSc, respectively), including doctoral research in analytic philosophy of mind. My interests lie at the intersection of logic, conceptual analysis, cognition, and artificial intelligence.
 
 ## Current project
 
