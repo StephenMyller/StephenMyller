@@ -1,16 +1,25 @@
-## Hi there 👋
+# Stephen Müller
 
-<!--
-**StephenMyller/StephenMyller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Philosophy · Logic · Artificial Intelligence*
 
-Here are some ideas to get you started:
+I am a PhD researcher in analytic philosophy of mind, with an MA in Philosophy and an MSc in Psychology. My academic and professional interests lie at the intersection of conceptual analysis, formal reasoning, cognition, and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Alongside my academic work, I work on LLM evaluation, benchmark development, and quality assurance.
+
+## Current project
+
+### Math Through a Logical Microscope
+
+An interactive textbook exploring the logical foundations of mathematics through axiomatic set theory and Gentzen-style natural deduction.
+
+The project develops a reading environment in which mathematical proofs are not merely presented but can be interactively decomposed into their underlying logical inferences and axiomatic dependencies.
+
+[Read the interactive textbook](https://stephenmyller.github.io/STCH---Interactive/) · [Explore the source repository](https://github.com/StephenMyller/STCH---Interactive)
+
+## Areas of interest
+
+- Mathematical logic and foundations of mathematics
+- Philosophy of mind and cognitive science
+- Formal and conceptual reasoning
+- LLM evaluation and reasoning benchmarks
+- AI-assisted development of educational tools
